@@ -95,12 +95,12 @@ cloud     gcp · azure · vercel · docker
 
 **pull requests**
 
+- `open` [feat(services): live status for the most-used government services](https://github.com/bettergovph/bettergov/pull/775) <sub>bettergovph/bettergov</sub>
+- `open` [fix(services): update four stale service links](https://github.com/bettergovph/bettergov/pull/774) <sub>bettergovph/bettergov</sub>
 - `merged` [Label the TORGO transfer charts and stop posts overflowing on phones](https://github.com/tinig-labs/tiniglabs.digital/pull/8) <sub>tinig-labs/tiniglabs.digital</sub>
 - `merged` [Use the full width of wide screens in blog posts](https://github.com/tinig-labs/tiniglabs.digital/pull/7) <sub>tinig-labs/tiniglabs.digital</sub>
 - `merged` [Publish the Zero-shot TORGO research report](https://github.com/tinig-labs/tiniglabs.digital/pull/6) <sub>tinig-labs/tiniglabs.digital</sub>
 - `open` [tl: Add initial support for Tagalog](https://github.com/espeak-ng/espeak-ng/pull/2713) <sub>espeak-ng/espeak-ng</sub>
-- `merged` [Cut GPU idle time and stop idle tabs from waking the database](https://github.com/tinig-labs/notebook.tiniglabs.digital/pull/8) <sub>tinig-labs/notebook.tiniglabs.digital</sub>
-- `merged` [Remove the staging environment](https://github.com/tinig-labs/notebook.tiniglabs.digital/pull/7) <sub>tinig-labs/notebook.tiniglabs.digital</sub>
 
 </td><td width="50%" valign="top">
 
