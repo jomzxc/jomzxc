@@ -95,23 +95,23 @@ cloud     gcp · azure · vercel · docker
 
 **pull requests**
 
+- `merged` [Fix public key check and Modal seal key loading](https://github.com/tinig-labs/notebook.tiniglabs.digital/pull/10) <sub>tinig-labs/notebook.tiniglabs.digital</sub>
+- `merged` [Make the notebook end-to-end encrypted](https://github.com/tinig-labs/notebook.tiniglabs.digital/pull/9) <sub>tinig-labs/notebook.tiniglabs.digital</sub>
 - `open` [feat(services): live status for the most-used government services](https://github.com/bettergovph/bettergov/pull/775) <sub>bettergovph/bettergov</sub>
 - `open` [fix(services): update four stale service links](https://github.com/bettergovph/bettergov/pull/774) <sub>bettergovph/bettergov</sub>
 - `merged` [Label the TORGO transfer charts and stop posts overflowing on phones](https://github.com/tinig-labs/tiniglabs.digital/pull/8) <sub>tinig-labs/tiniglabs.digital</sub>
 - `merged` [Use the full width of wide screens in blog posts](https://github.com/tinig-labs/tiniglabs.digital/pull/7) <sub>tinig-labs/tiniglabs.digital</sub>
-- `merged` [Publish the Zero-shot TORGO research report](https://github.com/tinig-labs/tiniglabs.digital/pull/6) <sub>tinig-labs/tiniglabs.digital</sub>
-- `open` [tl: Add initial support for Tagalog](https://github.com/espeak-ng/espeak-ng/pull/2713) <sub>espeak-ng/espeak-ng</sub>
 
 </td><td width="50%" valign="top">
 
 **commits**
 
+- `7ba0d18` [Fix public key check and Modal seal key loading (#10)](https://github.com/tinig-labs/notebook.tiniglabs.digital/commit/7ba0d18421b931ce2b4605442a5638d4ad50cc27) <sub>tinig-labs/notebook.tiniglabs.digital</sub>
+- `647eb8a` [Make the notebook end-to-end encrypted (#9)](https://github.com/tinig-labs/notebook.tiniglabs.digital/commit/647eb8af338fda486ef531a8bd51add72d5ffd59) <sub>tinig-labs/notebook.tiniglabs.digital</sub>
 - `850dfd9` [Label each transfer chart and stop posts overflowing on phon](https://github.com/tinig-labs/tiniglabs.digital/commit/850dfd936649399f2b6a3709688ef9ad00868796) <sub>tinig-labs/tiniglabs.digital</sub>
 - `ca5d131` [Align blog posts with the header width](https://github.com/tinig-labs/tiniglabs.digital/commit/ca5d1313c217953442c56a542530998677ef887f) <sub>tinig-labs/tiniglabs.digital</sub>
 - `b07ece0` [Limit the wide layout to the blog posts](https://github.com/tinig-labs/tiniglabs.digital/commit/b07ece0c84ae3b0747412695f9327b4e621f3598) <sub>tinig-labs/tiniglabs.digital</sub>
 - `ffd0aab` [Use the full width of laptop and desktop screens](https://github.com/tinig-labs/tiniglabs.digital/commit/ffd0aab311e480447ea38ba1d9e3fc81fc9f306b) <sub>tinig-labs/tiniglabs.digital</sub>
-- `cf74322` [Credit the Zero-shot TORGO post to Jommel Rowin Sabater](https://github.com/tinig-labs/tiniglabs.digital/commit/cf743229a582f369e1d8d794112a1661f497b376) <sub>tinig-labs/tiniglabs.digital</sub>
-- `3cba992` [Update the listener's verdict: F03's clone sounds like F03 t](https://github.com/tinig-labs/tiniglabs.digital/commit/3cba9924e476a20000cbcf68d7682c4d6d324ae2) <sub>tinig-labs/tiniglabs.digital</sub>
 
 </td></tr></table>
 <!-- RECENT:END -->
