@@ -95,23 +95,23 @@ cloud     gcp · azure · vercel · docker
 
 **pull requests**
 
-- `merged` [Open the beta: anyone can sign up, admins block instead of approve](https://github.com/tinig-labs/notebook.tiniglabs.digital/pull/11) <sub>tinig-labs/notebook.tiniglabs.digital</sub>
-- `merged` [Fix public key check and Modal seal key loading](https://github.com/tinig-labs/notebook.tiniglabs.digital/pull/10) <sub>tinig-labs/notebook.tiniglabs.digital</sub>
-- `merged` [Make the notebook end-to-end encrypted](https://github.com/tinig-labs/notebook.tiniglabs.digital/pull/9) <sub>tinig-labs/notebook.tiniglabs.digital</sub>
-- `open` [feat(services): live status for the most-used government services](https://github.com/bettergovph/bettergov/pull/775) <sub>bettergovph/bettergov</sub>
-- `open` [fix(services): update four stale service links](https://github.com/bettergovph/bettergov/pull/774) <sub>bettergovph/bettergov</sub>
-- `merged` [Label the TORGO transfer charts and stop posts overflowing on phones](https://github.com/tinig-labs/tiniglabs.digital/pull/8) <sub>tinig-labs/tiniglabs.digital</sub>
+- `merged` [Give the promo video's uploadDate a time and timezone](https://github.com/tinig-labs/tiniglabs.digital/pull/12) <sub>tinig-labs/tiniglabs.digital</sub>
+- `merged` [Serve social cards as real PNG files](https://github.com/tinig-labs/tiniglabs.digital/pull/11) <sub>tinig-labs/tiniglabs.digital</sub>
+- `merged` [Announce the notebook's open beta on the blog](https://github.com/tinig-labs/tiniglabs.digital/pull/10) <sub>tinig-labs/tiniglabs.digital</sub>
+- `merged` [Add Tagalog word lists and a phonological processes guide](https://github.com/tinig-labs/notebook.tiniglabs.digital/pull/14) <sub>tinig-labs/notebook.tiniglabs.digital</sub>
+- `merged` [Add free IPA and PCC tools for SLPs](https://github.com/tinig-labs/notebook.tiniglabs.digital/pull/13) <sub>tinig-labs/notebook.tiniglabs.digital</sub>
+- `merged` [Help search engines find the notebook](https://github.com/tinig-labs/notebook.tiniglabs.digital/pull/12) <sub>tinig-labs/notebook.tiniglabs.digital</sub>
 
 </td><td width="50%" valign="top">
 
 **commits**
 
-- `875c7e9` [Open the beta: anyone can sign up, admins block instead of a](https://github.com/tinig-labs/notebook.tiniglabs.digital/commit/875c7e9a110fa0e3ae81f91a3b2e8cc078765a9d) <sub>tinig-labs/notebook.tiniglabs.digital</sub>
-- `7ba0d18` [Fix public key check and Modal seal key loading (#10)](https://github.com/tinig-labs/notebook.tiniglabs.digital/commit/7ba0d18421b931ce2b4605442a5638d4ad50cc27) <sub>tinig-labs/notebook.tiniglabs.digital</sub>
-- `647eb8a` [Make the notebook end-to-end encrypted (#9)](https://github.com/tinig-labs/notebook.tiniglabs.digital/commit/647eb8af338fda486ef531a8bd51add72d5ffd59) <sub>tinig-labs/notebook.tiniglabs.digital</sub>
-- `850dfd9` [Label each transfer chart and stop posts overflowing on phon](https://github.com/tinig-labs/tiniglabs.digital/commit/850dfd936649399f2b6a3709688ef9ad00868796) <sub>tinig-labs/tiniglabs.digital</sub>
-- `ca5d131` [Align blog posts with the header width](https://github.com/tinig-labs/tiniglabs.digital/commit/ca5d1313c217953442c56a542530998677ef887f) <sub>tinig-labs/tiniglabs.digital</sub>
-- `b07ece0` [Limit the wide layout to the blog posts](https://github.com/tinig-labs/tiniglabs.digital/commit/b07ece0c84ae3b0747412695f9327b4e621f3598) <sub>tinig-labs/tiniglabs.digital</sub>
+- `386bb1e` [Give the promo video's uploadDate a time and timezone](https://github.com/tinig-labs/tiniglabs.digital/commit/386bb1ed31cbfa310903f259c25be64cf4931d81) <sub>tinig-labs/tiniglabs.digital</sub>
+- `410b738` [Serve social cards as real PNG files](https://github.com/tinig-labs/tiniglabs.digital/commit/410b73899556e4a12440e8ed091c54e8417d074b) <sub>tinig-labs/tiniglabs.digital</sub>
+- `2b8d4f1` [Announce the notebook's open beta on the blog](https://github.com/tinig-labs/tiniglabs.digital/commit/2b8d4f1a09e549923d0b812d9156d5b49371a9fc) <sub>tinig-labs/tiniglabs.digital</sub>
+- `7e52288` [Add Tagalog word lists and a phonological processes guide (#](https://github.com/tinig-labs/notebook.tiniglabs.digital/commit/7e5228829f8b3a8af6ec8f89165a6de7e814663d) <sub>tinig-labs/notebook.tiniglabs.digital</sub>
+- `491d292` [Add free IPA and PCC tools for SLPs (#13)](https://github.com/tinig-labs/notebook.tiniglabs.digital/commit/491d292ba1e183a8f6c5eed36e1a3860656f78b8) <sub>tinig-labs/notebook.tiniglabs.digital</sub>
+- `e21848a` [Help search engines find the notebook (#12)](https://github.com/tinig-labs/notebook.tiniglabs.digital/commit/e21848a9546e0cef0f0c4e3e54480cd7467a6718) <sub>tinig-labs/notebook.tiniglabs.digital</sub>
 
 </td></tr></table>
 <!-- RECENT:END -->
