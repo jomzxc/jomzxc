@@ -95,12 +95,12 @@ cloud     gcp · azure · vercel · docker
 
 **pull requests**
 
+- `open` [Optimize images](https://github.com/dabestakoh/ReChord/pull/45) <sub>dabestakoh/ReChord</sub>
 - `merged` [Give the promo video's uploadDate a time and timezone](https://github.com/tinig-labs/tiniglabs.digital/pull/12) <sub>tinig-labs/tiniglabs.digital</sub>
 - `merged` [Serve social cards as real PNG files](https://github.com/tinig-labs/tiniglabs.digital/pull/11) <sub>tinig-labs/tiniglabs.digital</sub>
 - `merged` [Announce the notebook's open beta on the blog](https://github.com/tinig-labs/tiniglabs.digital/pull/10) <sub>tinig-labs/tiniglabs.digital</sub>
 - `merged` [Add Tagalog word lists and a phonological processes guide](https://github.com/tinig-labs/notebook.tiniglabs.digital/pull/14) <sub>tinig-labs/notebook.tiniglabs.digital</sub>
 - `merged` [Add free IPA and PCC tools for SLPs](https://github.com/tinig-labs/notebook.tiniglabs.digital/pull/13) <sub>tinig-labs/notebook.tiniglabs.digital</sub>
-- `merged` [Help search engines find the notebook](https://github.com/tinig-labs/notebook.tiniglabs.digital/pull/12) <sub>tinig-labs/notebook.tiniglabs.digital</sub>
 
 </td><td width="50%" valign="top">
 
