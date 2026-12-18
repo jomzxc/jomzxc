@@ -95,8 +95,8 @@ cloud     gcp · azure · vercel · docker
 
 **pull requests**
 
-- `open` [chore: optimize images](https://github.com/dabestakoh/ReChord/pull/67) <sub>dabestakoh/ReChord</sub>
-- `open` [feat(player): add the Cassette now-playing layout](https://github.com/dabestakoh/ReChord/pull/49) <sub>dabestakoh/ReChord</sub>
+- `merged` [chore: optimize images](https://github.com/dabestakoh/ReChord/pull/67) <sub>dabestakoh/ReChord</sub>
+- `open` [feat(player): add the Tape deck now-playing layout](https://github.com/dabestakoh/ReChord/pull/49) <sub>dabestakoh/ReChord</sub>
 - `closed` [Showcase pictures for the Cassette layout](https://github.com/jomzxc/ReChord/pull/2) <sub>jomzxc/ReChord</sub>
 - `closed` [Optimize images](https://github.com/dabestakoh/ReChord/pull/45) <sub>dabestakoh/ReChord</sub>
 - `merged` [Give the promo video's uploadDate a time and timezone](https://github.com/tinig-labs/tiniglabs.digital/pull/12) <sub>tinig-labs/tiniglabs.digital</sub>
