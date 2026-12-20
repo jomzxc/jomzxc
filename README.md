@@ -95,7 +95,7 @@ cloud     gcp · azure · vercel · docker
 
 **pull requests**
 
-- `open` [perf(storage): shrink installed app footprint via on-demand Automix models and lossless asset trims](https://github.com/dabestakoh/ReChord/pull/82) <sub>dabestakoh/ReChord</sub>
+- `merged` [perf(storage): shrink installed app footprint via on-demand Automix models and lossless asset trims](https://github.com/dabestakoh/ReChord/pull/82) <sub>dabestakoh/ReChord</sub>
 - `merged` [chore: optimize images](https://github.com/dabestakoh/ReChord/pull/67) <sub>dabestakoh/ReChord</sub>
 - `merged` [feat(player): add the Tape deck now-playing layout](https://github.com/dabestakoh/ReChord/pull/49) <sub>dabestakoh/ReChord</sub>
 - `closed` [Showcase pictures for the Cassette layout](https://github.com/jomzxc/ReChord/pull/2) <sub>jomzxc/ReChord</sub>
