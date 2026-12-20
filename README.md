@@ -95,12 +95,12 @@ cloud     gcp · azure · vercel · docker
 
 **pull requests**
 
+- `open` [Watch app: three-page redesign, bezel controls and a single now-playing entry](https://github.com/dabestakoh/ReChord/pull/93) <sub>dabestakoh/ReChord</sub>
+- `closed` [Watch app: three-page redesign, bezel controls and a single now-playing entry](https://github.com/dabestakoh/ReChord/pull/91) <sub>dabestakoh/ReChord</sub>
+- `closed` [Watch app: three-page redesign, bezel controls and a single now-playing entry](https://github.com/jomzxc/ReChord/pull/3) <sub>jomzxc/ReChord</sub>
+- `open` [Fix upward track reordering in playlists and queues](https://github.com/dabestakoh/ReChord/pull/90) <sub>dabestakoh/ReChord</sub>
 - `merged` [perf(storage): shrink installed app footprint via on-demand Automix models and lossless asset trims](https://github.com/dabestakoh/ReChord/pull/82) <sub>dabestakoh/ReChord</sub>
 - `merged` [chore: optimize images](https://github.com/dabestakoh/ReChord/pull/67) <sub>dabestakoh/ReChord</sub>
-- `merged` [feat(player): add the Tape deck now-playing layout](https://github.com/dabestakoh/ReChord/pull/49) <sub>dabestakoh/ReChord</sub>
-- `closed` [Showcase pictures for the Cassette layout](https://github.com/jomzxc/ReChord/pull/2) <sub>jomzxc/ReChord</sub>
-- `closed` [Optimize images](https://github.com/dabestakoh/ReChord/pull/45) <sub>dabestakoh/ReChord</sub>
-- `merged` [Give the promo video's uploadDate a time and timezone](https://github.com/tinig-labs/tiniglabs.digital/pull/12) <sub>tinig-labs/tiniglabs.digital</sub>
 
 </td><td width="50%" valign="top">
 
