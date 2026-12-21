@@ -95,12 +95,12 @@ cloud     gcp · azure · vercel · docker
 
 **pull requests**
 
+- `open` [feat(player): add the Speaker now-playing layout](https://github.com/dabestakoh/ReChord/pull/94) <sub>dabestakoh/ReChord</sub>
 - `open` [Watch app: three-page redesign, bezel controls and a single now-playing entry](https://github.com/dabestakoh/ReChord/pull/93) <sub>dabestakoh/ReChord</sub>
 - `closed` [Watch app: three-page redesign, bezel controls and a single now-playing entry](https://github.com/dabestakoh/ReChord/pull/91) <sub>dabestakoh/ReChord</sub>
 - `closed` [Watch app: three-page redesign, bezel controls and a single now-playing entry](https://github.com/jomzxc/ReChord/pull/3) <sub>jomzxc/ReChord</sub>
 - `open` [Fix upward track reordering in playlists and queues](https://github.com/dabestakoh/ReChord/pull/90) <sub>dabestakoh/ReChord</sub>
 - `merged` [perf(storage): shrink installed app footprint via on-demand Automix models and lossless asset trims](https://github.com/dabestakoh/ReChord/pull/82) <sub>dabestakoh/ReChord</sub>
-- `merged` [chore: optimize images](https://github.com/dabestakoh/ReChord/pull/67) <sub>dabestakoh/ReChord</sub>
 
 </td><td width="50%" valign="top">
 
