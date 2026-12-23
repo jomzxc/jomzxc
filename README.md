@@ -95,12 +95,12 @@ cloud     gcp · azure · vercel · docker
 
 **pull requests**
 
+- `open` [fix(release): ship the watch app inside release APKs](https://github.com/dabestakoh/ReChord/pull/112) <sub>dabestakoh/ReChord</sub>
 - `open` [perf(player): draw the Speaker layout's still parts once](https://github.com/dabestakoh/ReChord/pull/108) <sub>dabestakoh/ReChord</sub>
 - `merged` [Add selected downloads to playlists](https://github.com/dabestakoh/ReChord/pull/101) <sub>dabestakoh/ReChord</sub>
 - `merged` [feat(player): add the Speaker now-playing layout](https://github.com/dabestakoh/ReChord/pull/94) <sub>dabestakoh/ReChord</sub>
 - `merged` [Watch app: three-page redesign, bezel controls and a single now-playing entry](https://github.com/dabestakoh/ReChord/pull/93) <sub>dabestakoh/ReChord</sub>
 - `closed` [Watch app: three-page redesign, bezel controls and a single now-playing entry](https://github.com/dabestakoh/ReChord/pull/91) <sub>dabestakoh/ReChord</sub>
-- `closed` [Watch app: three-page redesign, bezel controls and a single now-playing entry](https://github.com/jomzxc/ReChord/pull/3) <sub>jomzxc/ReChord</sub>
 
 </td><td width="50%" valign="top">
 
