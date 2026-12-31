@@ -95,12 +95,12 @@ cloud     gcp · azure · vercel · docker
 
 **pull requests**
 
+- `merged` [feat(ui): select songs on Home and across pages](https://github.com/dabestakoh/ReChord/pull/208) <sub>dabestakoh/ReChord</sub>
+- `merged` [feat(extensions): add optional extensions that can change the app](https://github.com/dabestakoh/ReChord/pull/207) <sub>dabestakoh/ReChord</sub>
 - `closed` [feat(skins): change the whole app's look from a skin file](https://github.com/dabestakoh/ReChord/pull/203) <sub>dabestakoh/ReChord</sub>
 - `merged` [feat(settings): add graphics quality presets and effect switches](https://github.com/dabestakoh/ReChord/pull/198) <sub>dabestakoh/ReChord</sub>
 - `merged` [feat(navigation): keep each tab's place and keep search results](https://github.com/dabestakoh/ReChord/pull/123) <sub>dabestakoh/ReChord</sub>
 - `merged` [refactor(player): give each Now Playing layout its own folder](https://github.com/dabestakoh/ReChord/pull/120) <sub>dabestakoh/ReChord</sub>
-- `merged` [fix(release): ship the watch app inside release APKs](https://github.com/dabestakoh/ReChord/pull/112) <sub>dabestakoh/ReChord</sub>
-- `merged` [perf(player): draw the Speaker layout's still parts once](https://github.com/dabestakoh/ReChord/pull/108) <sub>dabestakoh/ReChord</sub>
 
 </td><td width="50%" valign="top">
 
