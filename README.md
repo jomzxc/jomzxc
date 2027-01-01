@@ -95,7 +95,7 @@ cloud     gcp · azure · vercel · docker
 
 **pull requests**
 
-- `open` [feat(extensions): let extensions add and replace Now Playing layouts](https://github.com/dabestakoh/ReChord/pull/212) <sub>dabestakoh/ReChord</sub>
+- `merged` [feat(extensions): support custom Now Playing layouts](https://github.com/dabestakoh/ReChord/pull/212) <sub>dabestakoh/ReChord</sub>
 - `merged` [feat(ui): select songs on Home and across pages](https://github.com/dabestakoh/ReChord/pull/208) <sub>dabestakoh/ReChord</sub>
 - `merged` [feat(extensions): add optional extensions that can change the app](https://github.com/dabestakoh/ReChord/pull/207) <sub>dabestakoh/ReChord</sub>
 - `closed` [feat(skins): change the whole app's look from a skin file](https://github.com/dabestakoh/ReChord/pull/203) <sub>dabestakoh/ReChord</sub>
